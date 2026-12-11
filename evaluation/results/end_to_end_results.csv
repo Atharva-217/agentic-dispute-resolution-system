@@ -1,0 +1,25 @@
+test_id,user_id,user_input,scenario,expected_intent,actual_intent,intent_correct,expected_decision,actual_decision,decision_correct,overall_correct,reason,latency_seconds
+E001,1,refund for order 1001,fraud_detection,refund,refund,True,Flagged,Flagged,True,True,Your account has been flagged due to unusual dispute activity,0.05391770000278484
+E002,1,I want my money back for order 1001,fraud_detection,refund,refund,True,Flagged,Flagged,True,True,Your account has been flagged due to unusual dispute activity,0.05143580000003567
+E003,1,replace order 1001,fraud_detection,replacement,replacement,True,Flagged,Flagged,True,True,Your account has been flagged due to unusual dispute activity,0.25628190000134055
+E004,2,refund for order 1002,payment_validation,refund,refund,True,Rejected,Rejected,True,True,Payment not completed for this order,0.038543500002560904
+E005,2,replace order 1002,payment_validation,replacement,replacement,True,Rejected,Rejected,True,True,Payment not completed for this order,0.011929700001928722
+E006,2,return order 1002,payment_validation,return,return,True,Rejected,Rejected,True,True,Payment not completed for this order,0.006661499999609077
+E007,3,refund for order 1003,category_restriction,refund,refund,True,Rejected,Rejected,True,True,Refund not allowed for category 'perishable',0.0836546000027738
+E008,3,return order 1003,category_restriction,return,return,True,Rejected,Rejected,True,True,Return not allowed for category 'perishable',0.08974680000028457
+E009,3,replace order 1003,category_restriction,replacement,replacement,True,Rejected,Rejected,True,True,Replacement not allowed for category 'perishable',0.07895799999823794
+E010,2,refund for order 1005,already_refunded,refund,refund,True,Rejected,Rejected,True,True,This order has already been refunded,0.005385599997680401
+E011,2,replace order 1005,already_refunded,replacement,replacement,True,Rejected,Rejected,True,True,This order has already been refunded,0.017596199999388773
+E012,2,return order 1005,already_refunded,return,return,True,Rejected,Rejected,True,True,This order has already been refunded,0.010583399998722598
+E013,2,refund for order 1001,authorization,refund,refund,True,Unauthorized,Unauthorized,True,True,You can only raise disputes for your own orders,0.007762100001855288
+E014,3,replace order 1001,authorization,replacement,replacement,True,Unauthorized,Unauthorized,True,True,You can only raise disputes for your own orders,0.005168499999854248
+E015,1,return order 1002,authorization,return,return,True,Unauthorized,Unauthorized,True,True,You can only raise disputes for your own orders,0.008220700001402292
+E016,1,refund for order 9999,invalid_order,refund,refund,True,Invalid Order,Invalid Order,True,True,No order found with ID 9999,0.006207200000062585
+E017,2,replace order 8888,invalid_order,replacement,replacement,True,Invalid Order,Invalid Order,True,True,No order found with ID 8888,0.005305300001055002
+E018,3,return order 7777,invalid_order,return,return,True,Invalid Order,Invalid Order,True,True,No order found with ID 7777,0.005349200000637211
+E019,1,I want a refund,missing_order_id,refund,refund,True,Need Order ID,Need Order ID,True,True,Order ID not found in input,0.004627199999958975
+E020,2,Please replace my damaged product,missing_order_id,replacement,replacement,True,Need Order ID,Need Order ID,True,True,Order ID not found in input,0.0019169999977748375
+E021,3,I want to return my purchase,missing_order_id,return,return,True,Need Order ID,Need Order ID,True,True,Order ID not found in input,0.0019066999993810896
+E022,1,There is something wrong with order 1001,ambiguous,unclear,unclear,True,Unknown,Unknown,True,True,"Could not understand your request. Please mention if you want a refund, return, or replacement.",20.75168510000003
+E023,2,I need help with order 1002,ambiguous,unclear,unclear,True,Unknown,Unknown,True,True,"Could not understand your request. Please mention if you want a refund, return, or replacement.",20.656884700001683
+E024,3,There is a problem with my purchase,ambiguous,unclear,unclear,True,Unknown,Unknown,True,True,"Could not understand your request. Please mention if you want a refund, return, or replacement.",20.509656500002166

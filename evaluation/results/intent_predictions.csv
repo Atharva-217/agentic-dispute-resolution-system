@@ -1,0 +1,61 @@
+test_id,user_input,expected_intent,predicted_intent,correct,latency_seconds
+T001,I want a refund for order 1001,refund,refund,True,1.9699999029398896e-05
+T002,Please refund order 1002,refund,refund,True,2.13999992411118e-05
+T003,I need my money back for order 1003,refund,refund,True,1.650000012887176e-05
+T004,Can I get a refund on my purchase?,refund,refund,True,2.0600000425474718e-05
+T005,The product is damaged and I want my money back,refund,refund,True,2.4400000256719068e-05
+T006,Please reimburse me for this order,refund,refund,True,2.5400000595254824e-05
+T007,"I don't want another product, just give me my money back",refund,refund,True,2.8800001018680632e-05
+T008,Can the amount I paid be credited back?,refund,refund,True,1.1369155999982468
+T009,The phone arrived broken and I want my payment reversed,refund,refund,True,0.8248391000015545
+T010,"I was charged for a defective product, reimburse me",refund,refund,True,1.9400000383029692e-05
+T011,I want the amount returned to my account,refund,return,False,2.8700000257231295e-05
+T012,Give me my money back instead of replacing it,refund,refund,True,1.8300001102034003e-05
+T013,Can you reverse my payment for order 1005?,refund,refund,True,0.8348516000005475
+T014,I would like reimbursement for this damaged item,refund,refund,True,2.2399999579647556e-05
+T015,Please credit the purchase amount back to me,refund,refund,True,0.8461109999989276
+T016,I want to return order 1001,return,return,True,2.429999949526973e-05
+T017,How can I send this product back?,return,return,True,0.8384698999998363
+T018,I don't want this item anymore and want to send it back,return,return,True,0.76085299999977
+T019,Please arrange a return for my purchase,return,return,True,3.400000059627928e-05
+T020,I need to return the product I received,return,return,True,3.2100000680657104e-05
+T021,Can I send order 1003 back?,return,return,True,0.838608000000022
+T022,I changed my mind and would like to return the item,return,return,True,3.1200001103570685e-05
+T023,Please take this product back,return,return,True,0.8327707000007649
+T024,How do I ship this purchase back to you?,return,return,True,0.8494747999993706
+T025,I received the item but want to return it,return,return,True,3.319999996165279e-05
+T026,Can you arrange pickup so I can return this?,return,return,True,4.129999979340937e-05
+T027,I no longer need the item and want to send it back,return,return,True,0.918099099999381
+T028,I would like to initiate a return,return,return,True,2.9200000426499173e-05
+T029,Take the product back please,return,return,True,0.8425358000004053
+T030,I need to send my purchase back,return,return,True,11.222350000000006
+T031,I want a replacement for order 1001,replacement,replacement,True,2.3099999452824704e-05
+T032,Please replace my damaged product,replacement,replacement,True,2.0000001313746907e-05
+T033,Send me another unit instead,replacement,unclear,False,20.400110900000072
+T034,"The product is broken, can you send a new one?",replacement,replacement,True,0.8513199999997596
+T035,I want another product instead of a refund,replacement,refund,False,2.0899999071843922e-05
+T036,Can you exchange this defective item for a working one?,replacement,replacement,True,2.479999966453761e-05
+T037,Please send me a replacement device,replacement,replacement,True,2.4700000722077675e-05
+T038,My item doesn't work and I need another one,replacement,replacement,True,0.8474870000009105
+T039,Replace this with a new unit please,replacement,replacement,True,2.4599999960628338e-05
+T040,I received a defective item and want another one,replacement,replacement,True,0.8293412000002718
+T041,Can I exchange this for a functioning product?,replacement,replacement,True,2.209999911428895e-05
+T042,Send another piece because this one is broken,replacement,replacement,True,0.8384017999997013
+T043,"I don't want my money back, just replace the item",replacement,refund,False,1.9799999790848233e-05
+T044,Please arrange an exchange for this product,replacement,replacement,True,2.5000001187436283e-05
+T045,"The device arrived damaged, send a replacement",replacement,replacement,True,2.2000000171829015e-05
+T046,There is something wrong with my order,unclear,unclear,True,0.9140803000009328
+T047,I need help with order 1001,unclear,unclear,True,0.8452884999987873
+T048,My purchase has an issue,unclear,unclear,True,0.8664067000008799
+T049,Something happened to my package,unclear,unclear,True,11.12214430000131
+T050,I am unhappy with what I received,unclear,unclear,True,20.373533100000714
+T051,Can you help me with my product?,unclear,unclear,True,20.429627899999105
+T052,I have a problem with my recent purchase,unclear,unclear,True,20.60039879999931
+T053,My order isn't right,unclear,unclear,True,20.73840559999917
+T054,There seems to be an issue,unclear,unclear,True,20.4233478999995
+T055,I need assistance regarding an order,unclear,unclear,True,20.41725100000076
+T056,The product isn't what I expected,unclear,unclear,True,20.437877300000764
+T057,I have a complaint about my purchase,unclear,unclear,True,20.407202700000198
+T058,Something is wrong with the product,unclear,unclear,True,20.427751100000023
+T059,I need support for my order,unclear,unclear,True,20.43078500000047
+T060,I'm having trouble with something I purchased,unclear,unclear,True,20.367671600000904

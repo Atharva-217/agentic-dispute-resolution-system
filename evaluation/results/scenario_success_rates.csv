@@ -1,0 +1,9 @@
+scenario,count,sum,mean,success_percentage
+already_refunded,3,3,1.0,100.0
+ambiguous,3,3,1.0,100.0
+authorization,3,3,1.0,100.0
+category_restriction,3,3,1.0,100.0
+fraud_detection,3,3,1.0,100.0
+invalid_order,3,3,1.0,100.0
+missing_order_id,3,3,1.0,100.0
+payment_validation,3,3,1.0,100.0

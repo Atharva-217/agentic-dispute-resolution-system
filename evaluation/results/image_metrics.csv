@@ -1,0 +1,13 @@
+metric,value
+Accuracy,0.8181818181818182
+Precision,1.0
+Recall,0.8
+F1,0.8888888888888888
+True Positives,8.0
+True Negatives,1.0
+False Positives,0.0
+False Negatives,2.0
+Average Latency,6.681371354546255
+Median Latency,4.206937099999777
+P95 Latency,16.329411450000407
+API Errors,9.0

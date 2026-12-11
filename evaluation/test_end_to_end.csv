@@ -1,0 +1,25 @@
+test_id,user_id,user_input,expected_intent,expected_decision,scenario
+E001,1,"refund for order 1001",refund,Flagged,fraud_detection
+E002,1,"I want my money back for order 1001",refund,Flagged,fraud_detection
+E003,1,"replace order 1001",replacement,Flagged,fraud_detection
+E004,2,"refund for order 1002",refund,Rejected,payment_validation
+E005,2,"replace order 1002",replacement,Rejected,payment_validation
+E006,2,"return order 1002",return,Rejected,payment_validation
+E007,3,"refund for order 1003",refund,Rejected,category_restriction
+E008,3,"return order 1003",return,Rejected,category_restriction
+E009,3,"replace order 1003",replacement,Rejected,category_restriction
+E010,2,"refund for order 1005",refund,Rejected,already_refunded
+E011,2,"replace order 1005",replacement,Rejected,already_refunded
+E012,2,"return order 1005",return,Rejected,already_refunded
+E013,2,"refund for order 1001",refund,Unauthorized,authorization
+E014,3,"replace order 1001",replacement,Unauthorized,authorization
+E015,1,"return order 1002",return,Unauthorized,authorization
+E016,1,"refund for order 9999",refund,Invalid Order,invalid_order
+E017,2,"replace order 8888",replacement,Invalid Order,invalid_order
+E018,3,"return order 7777",return,Invalid Order,invalid_order
+E019,1,"I want a refund",refund,Need Order ID,missing_order_id
+E020,2,"Please replace my damaged product",replacement,Need Order ID,missing_order_id
+E021,3,"I want to return my purchase",return,Need Order ID,missing_order_id
+E022,1,"There is something wrong with order 1001",unclear,Unknown,ambiguous
+E023,2,"I need help with order 1002",unclear,Unknown,ambiguous
+E024,3,"There is a problem with my purchase",unclear,Unknown,ambiguous

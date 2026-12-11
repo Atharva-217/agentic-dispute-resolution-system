@@ -1,0 +1,13 @@
+test_id,agent,scenario,category,days_old,stock,expected_decision,actual_decision,decision_correct,action_correct,passed,reason,action_taken,latency_ms
+A001,refund,Full refund within 15 days,electronics,10,5,Approved,Approved,True,True,True,Refund calculated based on 10 days,Refund of ₹70000 initiated,0.055900000006658956
+A002,refund,Partial refund after 15 days,electronics,20,5,Approved,Approved,True,True,True,Refund calculated based on 20 days,Refund of ₹35000.0 initiated,0.059300000430084765
+A003,refund,Refund window expired,electronics,40,5,Rejected,Rejected,True,True,True,Refund window expired (40 days),None,0.02600000152597204
+A004,refund,Refund prohibited for clothing,clothing,10,5,Rejected,Rejected,True,True,True,Refund not allowed for category 'clothing',None,0.01939999856404029
+A005,replacement,Electronics replacement in stock,electronics,10,5,Approved,Approved,True,True,True,Stock available,Replacement order created,0.02680000034160912
+A006,replacement,Electronics replacement out of stock,electronics,10,0,Rejected,Rejected,True,True,True,Item out of stock,None,0.02059999678749591
+A007,replacement,Clothing replacement in stock,clothing,10,10,Approved,Approved,True,True,True,Stock available,Replacement order created,0.016199999663513154
+A008,replacement,Perishable replacement prohibited,perishable,5,20,Rejected,Rejected,True,True,True,Replacement not allowed for category 'perishable',None,0.020700001186924055
+A009,return,Valid clothing return,clothing,10,5,Approved,Approved,True,True,True,Eligible for return,Return label generated,0.036699999327538535
+A010,return,Expired clothing return,clothing,40,5,Rejected,Rejected,True,True,True,Return window expired (40 days),None,0.03369999831193127
+A011,return,Electronics return prohibited,electronics,10,5,Rejected,Rejected,True,True,True,Return not allowed for category 'electronics',None,0.02049999966402538
+A012,return,Perishable return prohibited,perishable,5,20,Rejected,Rejected,True,True,True,Return not allowed for category 'perishable',None,0.07189999814727344

@@ -1,0 +1,4 @@
+agent,count,sum,mean,success_percentage
+refund,4,4,1.0,100.0
+replacement,4,4,1.0,100.0
+return,4,4,1.0,100.0

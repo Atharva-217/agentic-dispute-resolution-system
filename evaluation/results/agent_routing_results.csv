@@ -1,0 +1,4 @@
+test_id,intent,expected_tool,actual_tool,passed,routing_latency_seconds
+R001,refund,process_refund,process_refund,True,3.7999998312443495e-06
+R002,return,process_return,process_return,True,4.19999923906289e-06
+R003,replacement,process_replacement,process_replacement,True,3.999997716164216e-06
